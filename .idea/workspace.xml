@@ -15,61 +15,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000137519907015" />
-      <entry key="MS500" value="1.1065793614709947" />
-      <entry key="S2" value="1.5717346483712755" />
-      <entry key="S5" value="1.9893594803715706" />
-      <entry key="S10" value="3.5734517918291013" />
-      <entry key="S30" value="10.056437902766302" />
-      <entry key="S60" value="14.311321341091237" />
-      <entry key="M2" value="17.780054533555592" />
-      <entry key="M5" value="25.84844599111442" />
-      <entry key="M10" value="39.28124125330819" />
-      <entry key="M15" value="51.541139810947286" />
-      <entry key="M30" value="79.90492847096925" />
-      <entry key="H1" value="109.96569690905065" />
-      <entry key="H2" value="133.16847991352057" />
-      <entry key="H4" value="147.80185226457775" />
-      <entry key="D1" value="161.93481325490777" />
-      <entry key="W1" value="164.55694982650502" />
+      <entry key="MS100" value="1.0000000000000062" />
+      <entry key="MS500" value="1.0015784740382592" />
+      <entry key="S2" value="1.3437500428220455" />
+      <entry key="S5" value="2.3781358426294483" />
+      <entry key="S10" value="3.931226439574659" />
+      <entry key="S30" value="9.228854767861314" />
+      <entry key="S60" value="13.600498842058537" />
+      <entry key="M2" value="17.928067454392522" />
+      <entry key="M5" value="27.239494388988415" />
+      <entry key="M10" value="40.56911531233005" />
+      <entry key="M15" value="52.20666282919561" />
+      <entry key="M30" value="85.17004211277178" />
+      <entry key="H1" value="142.57504670508044" />
+      <entry key="H2" value="210.94144950048062" />
+      <entry key="H4" value="267.44562596506034" />
+      <entry key="D1" value="333.1905966596912" />
+      <entry key="W1" value="346.6795454649956" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.244602642930808E-105" />
-      <entry key="S5" value="2.3252405695469414E-42" />
-      <entry key="S10" value="1.5248739520200472E-21" />
-      <entry key="S30" value="1.1510980182151985E-7" />
-      <entry key="S60" value="3.4228111912396216E-4" />
-      <entry key="M2" value="0.02015594945537746" />
-      <entry key="M5" value="0.2825587193649964" />
-      <entry key="M10" value="0.7693530663362761" />
-      <entry key="M15" value="1.1306210756566148" />
-      <entry key="M30" value="1.7599726773231268" />
-      <entry key="H1" value="2.2667806207828143" />
-      <entry key="H2" value="2.5982107428180874" />
-      <entry key="H4" value="2.789246840172823" />
-      <entry key="D1" value="2.9634033904438724" />
-      <entry key="W1" value="2.994734472172399" />
+      <entry key="MS500" value="6.494444E-317" />
+      <entry key="S2" value="8.977169993387646E-80" />
+      <entry key="S5" value="2.437744952291282E-32" />
+      <entry key="S10" value="1.7992693194219649E-16" />
+      <entry key="S30" value="9.99700989135007E-6" />
+      <entry key="S60" value="0.005549617165895283" />
+      <entry key="M2" value="0.1504161888120907" />
+      <entry key="M5" value="1.3571926784815465" />
+      <entry key="M10" value="3.33139468454783" />
+      <entry key="M15" value="4.868815974186136" />
+      <entry key="M30" value="8.36793911047607" />
+      <entry key="H1" value="12.705784509492863" />
+      <entry key="H2" value="16.65755344655831" />
+      <entry key="H4" value="19.4386581899566" />
+      <entry key="D1" value="22.341883840313034" />
+      <entry key="W1" value="22.90424408040634" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.04011989035986452" />
-      <entry key="MS500" value="0.6306985064505676" />
-      <entry key="S2" value="1.4212101194749447" />
-      <entry key="S5" value="1.92542841131406" />
-      <entry key="S10" value="3.5371506219707083" />
-      <entry key="S30" value="10.035433473301989" />
-      <entry key="S60" value="14.297618670557966" />
-      <entry key="M2" value="17.7908356949087" />
-      <entry key="M5" value="26.121192140297598" />
-      <entry key="M10" value="40.040275899569544" />
-      <entry key="M15" value="52.66221619949686" />
-      <entry key="M30" value="81.65772046684985" />
-      <entry key="H1" value="112.22783084105299" />
-      <entry key="H2" value="135.7639935122768" />
-      <entry key="H4" value="150.58963710644838" />
-      <entry key="D1" value="164.8979551096283" />
-      <entry key="W1" value="167.55164646779596" />
+      <entry key="MS100" value="0.5471468506303727" />
+      <entry key="MS500" value="0.8877585683896523" />
+      <entry key="S2" value="1.2969160323294822" />
+      <entry key="S5" value="2.2920723334654105" />
+      <entry key="S10" value="3.794503205944768" />
+      <entry key="S30" value="9.053139317664582" />
+      <entry key="S60" value="13.458306361451806" />
+      <entry key="M2" value="17.96909249042523" />
+      <entry key="M5" value="28.50773993025376" />
+      <entry key="M10" value="43.82533774994403" />
+      <entry key="M15" value="57.01132655394289" />
+      <entry key="M30" value="93.4921961577379" />
+      <entry key="H1" value="155.25030060025733" />
+      <entry key="H2" value="227.58034513079588" />
+      <entry key="H4" value="286.87375985001324" />
+      <entry key="D1" value="355.5305169863103" />
+      <entry key="W1" value="369.5835032152106" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -81,23 +81,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/marvin/Sites/slidingpuzzle&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Users/marvin/Sites/slidingpuzzle/node_modules/typescript/lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "js.debugger.nextJs.config.created.client": "true",
+    "js.debugger.nextJs.config.created.server": "true",
+    "last_opened_file_path": "/Users/marvin/Sites/slidingpuzzle",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "/Users/marvin/.nvm/versions/node/v24.6.0/lib/node_modules/typescript/lib"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="npm.Next.js: server-side">
     <configuration name="Next.js: debug client-side" type="JavascriptDebugType" uri="http://localhost:3000/">
       <method v="2" />
@@ -130,6 +132,7 @@
       <workItem from="1796466156595" duration="3194000" />
       <workItem from="1796606485554" duration="304000" />
       <workItem from="1796918046839" duration="5450000" />
+      <workItem from="1796923628593" duration="6154000" />
     </task>
     <servers />
   </component>
