@@ -4,14 +4,17 @@ export const initialColours:string[] = [
     'white', 'white', 'gray', 'gray', 'gray', 'gray', 'gray', 'white',
     'white', 'gray', 'white', 'white', 'white', 'white', 'gray', 'white', 'white'
   ];
-export function shuffleColours(colours:string[]):string[]{ //Fisher-Yates shuffle algorithm to randomise colours
-  const array = colours.slice();
-  const length = array.length;
-  for (let i = length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [array[i], array[j]] = [array[j], array[i]];
-  }
-  return array;
+//Fisher-Yates shuffle algorithm to randomise colours
+export function shuffleColours(colours:string[]):string[]{
+    const array = colours.slice();
+    const length = array.length;
+    do {
+        for (let i = length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+    } while (checkSolved(array));
+    return array;
 }
 //determine if puzzle is solved.
 export function checkSolved(colours:string[]):boolean{
